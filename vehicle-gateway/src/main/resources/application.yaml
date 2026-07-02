@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: vehicle-gateway
+
+mqtt:
+  broker: tcp://localhost:1883
+  clientId: vehicle-gateway
+  topic: vehicle/#
+
